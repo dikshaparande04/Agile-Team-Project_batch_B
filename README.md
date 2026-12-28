@@ -3,13 +3,13 @@ mini project for Agile pratical of batch B
 This project is development as part of an Agile pratical assignment to understand team
 collaboration and version control.
 ## Team Members
--student A
--student B
--student c
+-student x
+-student y
+-student z
 ## Tools Used
--GitHub
--Agile Board
--Markdown
+-c++
+-DBMS
+-html
 ## Branching Strategy
 - main:stable code
 - feature branches:individual feature
