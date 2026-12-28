@@ -1,4 +1,4 @@
-# Agile-Team-Project_batch_B
+## Agile-Team-Project_batch_B
 mini project for Agile pratical of batch B
 This project is development as part of an Agile pratical assignment to understand team
 collaboration and version control.
